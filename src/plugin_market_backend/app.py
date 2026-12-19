@@ -286,6 +286,7 @@ SERVER_STARTED_AT = datetime.now(timezone.utc)
 ensure_plugin_media_dirs()
 ensure_skill_dirs()
 app.mount("/assets", StaticFiles(directory=STATIC_DIR / "assets"), name="assets")
+app.mount("/market-js", StaticFiles(directory=STATIC_DIR / "market-js", check_dir=False), name="market-js")
 app.mount("/plugin-media", StaticFiles(directory=PLUGIN_MEDIA_DIR), name="plugin-media")
 
 

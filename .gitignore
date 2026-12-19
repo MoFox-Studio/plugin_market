@@ -72,6 +72,7 @@ frontend/dist/
 
 # 前端构建产物（由 `npm run build` 生成）
 src/plugin_market_backend/static/assets/
+src/plugin_market_backend/static/market-js/
 src/plugin_market_backend/static/font-licenses/
 src/plugin_market_backend/static/index.html
 
