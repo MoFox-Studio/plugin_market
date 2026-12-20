@@ -70,7 +70,7 @@ Authorization: Bearer <token>
 {
   "error": {
     "code": "ERROR_CODE",
-    "message": "Human readable message",
+    "message": "可供用户阅读的错误消息",
     "details": {}
   }
 }
@@ -327,7 +327,8 @@ Authorization: Bearer <token>
 | GET | /plugin/{plugin_id} | 公开 | 插件详情页直达入口 | index.html |
 | GET | /author/{author_id} | 公开 | 作者页直达入口 | index.html |
 | GET | /logo.png | 公开 | 站点 logo | 图片文件 |
-| GET | /assets/* | 公开 | 前端静态资源 | 静态文件 |
+| GET | /assets/* | 公开 | 前端样式、字体和图片等静态资源 | 静态文件 |
+| GET | /market-js/* | 公开 | 前端入口脚本、按需加载模块和 Worker | JavaScript 文件 |
 | GET | /plugin-media/* | 公开 | 上传后的图标与背景图 | 静态文件 |
 
 ### 8.2 健康检查与品牌信息
